@@ -4,9 +4,9 @@ Sub AddSheetsAndImportCSV()
     Dim wsMealPlanner As Worksheet
     Dim csvFilePath As String
     
-    ' Define file paths
-    csvFilePath = "C:\Users\rlangevin\Desktop\WIP\Food\VBA_Weekly_Meal_Plan_Generator\Recipe.csv"
-    Set wb = Workbooks.Open("C:\Users\rlangevin\Desktop\WIP\Food\VBA_Weekly_Meal_Plan_Generator\Weekly_Meal_Plan_Generator.xlsm")
+    ' Recipe.csv must be in the same folder as this workbook
+    csvFilePath = ThisWorkbook.Path & "\Recipe.csv"
+    Set wb = ThisWorkbook
     
     ' Add the "Recipes" sheet and import the CSV file
     On Error Resume Next
